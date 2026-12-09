@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fix Grammar</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <img class="logo" src="icons/icon48.png" alt="Fix Grammar" width="26" height="26">
+      <div>
+        <h1>Fix Grammar</h1>
+        <p class="subtitle">Instant grammar &amp; spelling fixes</p>
+      </div>
+    </div>
+    <label class="switch" aria-label="Enable Fix Grammar">
+      <input type="checkbox" id="toggle-enabled" checked>
+      <span class="slider"></span>
+    </label>
+  </header>
+
+  <main class="main">
+    <section class="card">
+      <div class="row">
+        <div>
+          <div class="label">Auto-check as you type</div>
+          <div class="hint">Off = click badge or press Alt+Shift+G</div>
+        </div>
+        <label class="switch" aria-label="Auto-check as you type">
+          <input type="checkbox" id="toggle-auto" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="row">
+        <div>
+          <div class="label">Show fix card automatically</div>
+          <div class="hint">Pop open the diff as soon as a fix is ready</div>
+        </div>
+        <label class="switch" aria-label="Show fix card automatically">
+          <input type="checkbox" id="toggle-auto-card" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="row" id="site-row" hidden>
+        <div>
+          <div class="label">Enable on <span id="site-host"></span></div>
+          <div class="hint">Pause Fix Grammar on this site only</div>
+        </div>
+        <label class="switch" aria-label="Enable on this site">
+          <input type="checkbox" id="toggle-site" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <label class="field-label" for="provider-select">AI Model</label>
+      <select id="provider-select" class="input">
+        <option value="local">On-device AI (Free &amp; Private)</option>
+        <option value="openai">OpenAI (API key)</option>
+        <option value="openrouter">OpenRouter (API key)</option>
+        <option value="groq">Groq (API key)</option>
+        <option value="custom">Custom OpenAI-compatible (Ollama / self-hosted)</option>
+      </select>
+
+      <div id="local-panel" class="panel">
+        <div class="status-row">
+          <span class="dot" id="local-dot"></span>
+          <span id="local-status-text">Checking on-device AI…</span>
+        </div>
+        <div id="local-help" class="help-box" hidden></div>
+      </div>
+
+      <div id="external-panel" class="panel" hidden>
+        <p class="privacy-note">
+          Your API key stays on this device (never synced). Text is sent directly to the provider you choose.
+        </p>
+
+        <div id="custom-url-wrap" class="field" hidden>
+          <label class="field-label" for="custom-endpoint">Endpoint URL</label>
+          <input type="url" id="custom-endpoint" class="input" placeholder="http://localhost:11434/v1/chat/completions">
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="model-input">Model</label>
+          <input type="text" id="model-input" class="input" placeholder="gpt-4o-mini">
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="apikey-input">API Key</label>
+          <input type="password" id="apikey-input" class="input" placeholder="sk-..." autocomplete="off">
+        </div>
+
+        <div class="btn-row">
+          <button type="button" id="save-provider-btn" class="btn btn-primary">Save</button>
+          <button type="button" id="test-provider-btn" class="btn btn-secondary">Test</button>
+        </div>
+        <div id="provider-msg" class="provider-msg" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>No account · No tracking</span>
+    <span>Alt+Shift+G</span>
+  </footer>
+
+  <script src="providers.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+/* Fix Grammar injected UI — !important is intentional to survive host-page CSS. */
+
+.fg-root {
+  all: initial !important;
+  box-sizing: border-box !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif !important;
+  line-height: 1.4 !important;
+  z-index: 2147483645 !important;
+}
+
+.fg-badge {
+  position: fixed !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  height: 24px !important;
+  padding: 0 9px !important;
+  border-radius: 999px !important;
+  border: 1px solid rgba(15, 23, 42, 0.12) !important;
+  background: #ffffff !important;
+  color: #0f172a !important;
+  font-size: 11.5px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.01em !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12) !important;
+  cursor: pointer !important;
+  user-select: none !important;
+  transition: transform 0.12s ease, background 0.15s ease, color 0.15s ease !important;
+}
+
+.fg-badge:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.16) !important;
+}
+
+.fg-badge--idle {
+  background: #f8fafc !important;
+  color: #334155 !important;
+}
+
+.fg-badge--checking {
+  background: #eff6ff !important;
+  border-color: #bfdbfe !important;
+  color: #1d4ed8 !important;
+}
+
+.fg-badge--fix {
+  background: #059669 !important;
+  border-color: #047857 !important;
+  color: #ffffff !important;
+}
+
+.fg-badge--clean {
+  background: #ecfdf5 !important;
+  border-color: #a7f3d0 !important;
+  color: #047857 !important;
+}
+
+.fg-badge--error {
+  background: #fef2f2 !important;
+  border-color: #fecaca !important;
+  color: #b91c1c !important;
+}
+
+.fg-card {
+  position: fixed !important;
+  display: none !important;
+  max-width: 380px !important;
+  padding: 12px 14px !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(15, 23, 42, 0.12) !important;
+  background: #ffffff !important;
+  color: #0f172a !important;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.18), 0 2px 6px rgba(15, 23, 42, 0.08) !important;
+  z-index: 2147483646 !important;
+}
+
+.fg-card-header {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  margin-bottom: 8px !important;
+}
+
+.fg-card-title-wrap {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+.fg-card-title {
+  font-size: 12.5px !important;
+  font-weight: 700 !important;
+  color: #0f172a !important;
+}
+
+.fg-card-engine {
+  font-size: 10.5px !important;
+  font-weight: 600 !important;
+  padding: 1px 6px !important;
+  border-radius: 999px !important;
+  background: #ecfdf5 !important;
+  color: #047857 !important;
+}
+
+.fg-icon-btn {
+  all: unset !important;
+  width: 22px !important;
+  height: 22px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 6px !important;
+  color: #64748b !important;
+  font-size: 16px !important;
+  cursor: pointer !important;
+}
+
+.fg-icon-btn:hover {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+.fg-diff {
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  color: #1e293b !important;
+  background: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 8px !important;
+  padding: 9px 10px !important;
+  max-height: 180px !important;
+  overflow-y: auto !important;
+  white-space: pre-wrap !important;
+  word-break: break-word !important;
+  margin-bottom: 10px !important;
+}
+
+.fg-diff-del {
+  background: #fee2e2 !important;
+  color: #991b1b !important;
+  text-decoration: line-through !important;
+  border-radius: 3px !important;
+  padding: 0 2px !important;
+}
+
+.fg-diff-add {
+  background: #d1fae5 !important;
+  color: #065f46 !important;
+  font-weight: 600 !important;
+  border-radius: 3px !important;
+  padding: 0 2px !important;
+}
+
+.fg-card-msg {
+  font-size: 12.5px !important;
+  color: #334155 !important;
+  margin-bottom: 10px !important;
+}
+
+.fg-card-msg--error {
+  color: #b91c1c !important;
+}
+
+.fg-card-actions {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+.fg-btn {
+  all: unset !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 28px !important;
+  padding: 0 11px !important;
+  border-radius: 7px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  user-select: none !important;
+}
+
+.fg-btn--primary {
+  background: #059669 !important;
+  color: #ffffff !important;
+}
+
+.fg-btn--primary:hover {
+  background: #047857 !important;
+}
+
+.fg-btn--secondary {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+.fg-btn--secondary:hover {
+  background: #e2e8f0 !important;
+}
+
+.fg-btn--ghost {
+  color: #64748b !important;
+  margin-left: auto !important;
+}
+
+.fg-btn--ghost:hover {
+  color: #0f172a !important;
+  background: #f1f5f9 !important;
+}

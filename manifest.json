@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "Fix Grammar — Free Private AI Grammar Checker",
+  "short_name": "Fix Grammar",
+  "version": "1.0.0",
+  "description": "Instant grammar & spelling fixes in any text box. Free, private on-device AI (no account), plus optional bring-your-own API key.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Fix Grammar"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "fix-grammar-check": {
+      "suggested_key": {
+        "default": "Alt+Shift+G"
+      },
+      "description": "Check grammar in the focused text box"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
