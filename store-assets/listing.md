@@ -18,8 +18,8 @@ WHY FIX GRAMMAR?
 • Instant grammar & spelling proposals — No rewriting your voice, no filler advice, no cluttered sidebars. Just fix mistakes and move on.
 • Free & private on-device AI (default) — Powered by Chrome's built-in on-device AI (Proofreader API & Gemini Nano). Your messages never leave your computer.
 • Works in your language — Detects the language you write in and fixes grammar without translating.
-• Bring your own model (optional) — Prefer cloud or self-hosted models? Switch in one click to OpenAI, OpenRouter, Groq, or any custom OpenAI-compatible API (including local Ollama).
-• Works everywhere — Gmail, LinkedIn, X, Slack, GitHub, Reddit, Notion, and any standard text box or rich-text editor.
+• Bring your own model (optional) — Prefer cloud or self-hosted models? Switch in one click to OpenAI, OpenRouter, Groq, or a custom OpenAI-compatible endpoint (including local Ollama).
+• Works everywhere — Runs in standard text boxes and rich-text editors across web apps and websites.
 • Full control — Auto-check as you type or switch to click-only / Alt+Shift+G, and pause on any site in one click.
 
 PRIVACY FIRST
@@ -28,7 +28,7 @@ PRIVACY FIRST
 • External API mode is strictly opt-in: your API key stays in local browser storage (never synced) and host permission is requested only for the endpoint you pick.
 
 REQUIREMENTS FOR ON-DEVICE AI
-Desktop Chrome with On-device AI enabled (chrome://settings/ai). If your device does not support Chrome's built-in AI, you can still use Fix Grammar with your own API key (OpenAI, OpenRouter, Groq, or local Ollama).
+Desktop Chrome with On-device AI enabled (chrome://settings/ai). If your device does not support built-in AI, you can still use Fix Grammar with your own compatible API key or a local model server.
 
 Open source: https://github.com/dzienisz/fix-grammar
 
