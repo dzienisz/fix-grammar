@@ -1,6 +1,6 @@
-# Fix Grammar
+# Fix Grammar — Local AI & Offline Grammar Checker
 
-**Instant grammar & spelling fixes in any text box — nothing else.**
+**Instant grammar & spelling fixes in any text box with Local AI (offline, free, no account) — nothing else.**
 
 Fix Grammar checks what you type in comments, emails, chats, and posts, immediately proposes the corrected version with a clear word diff, and lets you apply it in one click.
 

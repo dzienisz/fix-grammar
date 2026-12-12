@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.1] - 2026-12-11
+
+### Changed
+- **Clearer Local AI & Offline positioning.** Updated extension title to `Fix Grammar — Local AI & Offline Grammar Checker`, tightened short description, and refreshed store descriptions and promo tiles to highlight offline Local AI usage.
+
 ## [1.0.0] - 2026-12-09
 
 ### Added

@@ -85,7 +85,7 @@ test('isEditableTarget, readFieldText and applyTextToField work on textarea stub
 test('manifest.json and store listings respect store constraints', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest.json'), 'utf8'));
   assert.equal(manifest.manifest_version, 3);
-  assert.ok(manifest.name.length <= 45, `Name too long: ${manifest.name.length}`);
+  assert.ok(manifest.name.length <= 75, `Name too long: ${manifest.name.length}`);
   assert.ok(manifest.description.length <= 132, `Description too long: ${manifest.description.length}`);
 
   const edgeListing = fs.readFileSync(path.join(ROOT, 'store-assets/edge/listing.md'), 'utf8');

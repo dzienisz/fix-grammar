@@ -1,30 +1,30 @@
 # Microsoft Edge Add-ons Listing — Fix Grammar
 
-## Title (45 chars)
-Fix Grammar — Free Private AI Grammar Checker
+## Title (48 chars)
+Fix Grammar — Local AI & Offline Grammar Checker
 
-## Short description (128 chars)
-Instant grammar & spelling fixes in any text box. Free, private on-device AI (no account), plus optional bring-your-own API key.
+## Short description (123 chars)
+Instant grammar & spelling fixes with Local AI (offline, free, no account) or your own API key. Clear diff in any text box.
 
 ## Category
 Productivity
 
 ## Full description
-Write clean, error-free messages without accounts, subscriptions, or pop-up bloat.
+100% Local AI & offline grammar checker — no account, no subscription, no pop-up bloat.
 
-Fix Grammar does one thing well: as you type in any text box, it checks your grammar and spelling and immediately proposes the corrected message with a clear word-by-word diff. Click Apply fix to replace your text in one click — or Undo anytime.
+Fix Grammar does one thing well: as you type in any text box, it checks your grammar and spelling with Local AI right on your device and immediately proposes the corrected message with a clear word-by-word diff. Click Apply fix to replace your text in one click — or Undo anytime.
 
 WHY FIX GRAMMAR?
+• 100% Local AI & offline by default — Works with Microsoft Edge's built-in on-device Prompt API (enable edge://flags/#edge-prompt-api on supported hardware). Your messages never leave your computer and work offline.
 • Instant grammar & spelling proposals — No rewriting your voice, no filler advice, no cluttered sidebars. Just fix mistakes and move on.
-• Free & private on-device AI (default) — Works with Microsoft Edge's built-in on-device Prompt API (enable edge://flags/#edge-prompt-api on supported hardware). Your messages never leave your computer.
 • Works in your language — Detects the language you write in and fixes grammar without translating.
-• Bring your own model (optional) — Prefer cloud or self-hosted models? Switch in one click to OpenAI, OpenRouter, Groq, or any custom OpenAI-compatible API (including local Ollama).
-• Works everywhere — Outlook, LinkedIn, X, Slack, GitHub, Reddit, Notion, and any standard text box or rich-text editor.
+• Bring your own model (optional) — Prefer cloud or self-hosted models? Switch in one click to OpenAI, OpenRouter, Groq, or a custom OpenAI-compatible endpoint (including local Ollama).
+• Works everywhere — Runs in standard text boxes and rich-text editors across web apps and websites.
 • Full control — Auto-check as you type or switch to click-only / Alt+Shift+G, and pause on any site in one click.
 
 PRIVACY FIRST
 • Zero accounts, zero analytics, zero tracking.
-• On-device mode makes zero network requests.
+• Local AI mode runs offline and makes zero network requests.
 • External API mode is strictly opt-in: your API key stays in local browser storage (never synced) and host permission is requested only for the endpoint you pick.
 
 Open source: https://github.com/dzienisz/fix-grammar

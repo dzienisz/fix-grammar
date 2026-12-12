@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "Fix Grammar — Free Private AI Grammar Checker",
+  "name": "Fix Grammar — Local AI & Offline Grammar Checker",
   "short_name": "Fix Grammar",
-  "version": "1.0.0",
-  "description": "Instant grammar & spelling fixes in any text box. Free, private on-device AI (no account), plus optional bring-your-own API key.",
+  "version": "1.0.1",
+  "description": "Instant grammar & spelling fixes with Local AI (offline, free, no account) or your own API key. Clear diff in any text box.",
   "permissions": [
     "storage",
     "activeTab"
