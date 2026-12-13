@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+- An optional anonymous uninstall survey that opens without including checked text, API keys, or identifiers.
+
 ## [1.0.1] - 2026-12-11
 
 ### Changed

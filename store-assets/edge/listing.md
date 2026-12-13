@@ -26,6 +26,7 @@ PRIVACY FIRST
 • Zero accounts, zero analytics, zero tracking.
 • Local AI mode runs offline and makes zero network requests.
 • External API mode is strictly opt-in: your API key stays in local browser storage (never synced) and host permission is requested only for the endpoint you pick.
+• After uninstall, your browser opens an optional anonymous Google Form; its link includes no checked text, API key, or identifiers.
 
 Open source: https://github.com/dzienisz/fix-grammar
 
