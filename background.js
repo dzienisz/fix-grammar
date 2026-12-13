@@ -1,5 +1,11 @@
 'use strict';
 
+const UNINSTALL_SURVEY_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSf3P1Al_g-IfER0tsedZ8jPgCxuPPUj4-S2ax4w3GauMlN19g/viewform';
+
+if (typeof chrome !== 'undefined' && chrome.runtime?.setUninstallURL) {
+  chrome.runtime.setUninstallURL(UNINSTALL_SURVEY_URL);
+}
+
 if (typeof importScripts === 'function') {
   importScripts('providers.js');
 }
